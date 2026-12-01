@@ -1,0 +1,1 @@
+{"description":"Dead Man's Wake — a top-down pirate sailing game for make.fun","name":"dead-mans-wake","private":true,"scripts":{"handin":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
